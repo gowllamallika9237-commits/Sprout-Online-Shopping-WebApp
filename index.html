@@ -1,0 +1,172 @@
+<!-- 1. Setup and shared foundations -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fresh groceries and everyday essentials, delivered quickly.">
+  <title>Sprout — groceries at your pace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to products</a>
+
+  <!-- 2. Header and navigation -->
+  <header class="site-header">
+    <div class="header-top page-shell">
+      <a class="wordmark" href="#" aria-label="Sprout home">sprout<span>.</span></a>
+
+      <button class="location-button" type="button" aria-label="Choose delivery location">
+        <span class="location-pin" aria-hidden="true">⌖</span>
+        <span class="location-copy">
+          <strong>Delivering in 12 minutes</strong>
+          <span>Indiranagar, Bengaluru <span aria-hidden="true">⌄</span></span>
+        </span>
+      </button>
+
+      <button class="cart-button" type="button" aria-label="Shopping cart, 0 items">
+        <span aria-hidden="true">▱</span>
+        <span>Cart</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </div>
+
+    <div class="search-row page-shell">
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <span class="visually-hidden">Search groceries</span>
+        <input id="search-input" type="search" placeholder="Search for fruit, milk, snacks…" autocomplete="off">
+        <kbd>⌘ K</kbd>
+      </label>
+    </div>
+
+    <nav class="category-nav page-shell" aria-label="Shop by category">
+      <button class="category-link is-active" type="button" data-category="all">All</button>
+      <button class="category-link" type="button" data-category="fresh">Fresh produce</button>
+      <button class="category-link" type="button" data-category="dairy">Dairy & eggs</button>
+      <button class="category-link" type="button" data-category="pantry">Pantry</button>
+      <button class="category-link" type="button" data-category="snacks">Snacks</button>
+      <button class="category-link" type="button" data-category="drinks">Drinks</button>
+    </nav>
+  </header>
+
+  <!-- 3. Main content and product sections -->
+  <main id="main" class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A little fresher, a little faster</p>
+        <h1 id="hero-title">Good things,<br>on your doorstep.</h1>
+        <p>Fresh picks for your day, delivered with care in minutes.</p>
+        <a class="hero-cta" href="#products">Shop fresh picks <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sun-disc"></span>
+        <span class="hero-fruit fruit-one">🍊</span>
+        <span class="hero-fruit fruit-two">🥑</span>
+        <span class="hero-fruit fruit-three">🍋</span>
+        <span class="hero-basket"></span>
+        <span class="hero-leaf">✳</span>
+      </div>
+      <span class="hero-note">Picked with care <span aria-hidden="true">✳</span></span>
+    </section>
+
+    <section class="products-section" id="products" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Your everyday favourites</p>
+          <h2 id="products-title">Fresh finds</h2>
+        </div>
+        <p class="product-summary" id="product-summary" aria-live="polite">A few good things for today</p>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="fresh" data-name="Alphonso mangoes">
+          <div class="product-image image-mango">
+            <span class="product-badge">Seasonal</span>
+            <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=600&q=85" alt="Ripe golden mangoes">
+          </div>
+          <div class="product-info">
+            <p class="product-weight">2 pieces · approx. 400 g</p>
+            <h3>Alphonso mangoes</h3>
+            <div class="product-buy"><strong>₹129</strong><button class="add-button" type="button" aria-label="Add Alphonso mangoes to cart">Add</button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="dairy" data-name="Farm fresh milk">
+          <div class="product-image image-milk">
+            <span class="product-badge">Daily essential</span>
+            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=600&q=85" alt="Glass bottle of fresh milk">
+          </div>
+          <div class="product-info">
+            <p class="product-weight">1 litre · full cream</p>
+            <h3>Farm fresh milk</h3>
+            <div class="product-buy"><strong>₹68</strong><button class="add-button" type="button" aria-label="Add Farm fresh milk to cart">Add</button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="fresh" data-name="Avocado hass">
+          <div class="product-image image-avocado">
+            <span class="product-badge">Good fats</span>
+            <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=600&q=85" alt="Fresh avocado halves with green flesh">
+          </div>
+          <div class="product-info">
+            <p class="product-weight">1 piece · approx. 200 g</p>
+            <h3>Avocado hass</h3>
+            <div class="product-buy"><strong>₹99</strong><button class="add-button" type="button" aria-label="Add Avocado hass to cart">Add</button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="pantry" data-name="Golden rolled oats">
+          <div class="product-image image-oats">
+            <span class="product-badge">Breakfast hero</span>
+            <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=600&q=85" alt="A bowl of oats topped with fruit">
+          </div>
+          <div class="product-info">
+            <p class="product-weight">500 g · whole grain</p>
+            <h3>Golden rolled oats</h3>
+            <div class="product-buy"><strong>₹145</strong><button class="add-button" type="button" aria-label="Add Golden rolled oats to cart">Add</button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="snacks" data-name="Sea salt crackers">
+          <div class="product-image image-crackers">
+            <span class="product-badge">Made for sharing</span>
+            <img src="https://images.unsplash.com/photo-1590080877777-bd7b79ecf4b3?auto=format&fit=crop&w=600&q=85" alt="Golden crisp crackers arranged on a plate">
+          </div>
+          <div class="product-info">
+            <p class="product-weight">150 g · baked & crisp</p>
+            <h3>Sea salt crackers</h3>
+            <div class="product-buy"><strong>₹85</strong><button class="add-button" type="button" aria-label="Add Sea salt crackers to cart">Add</button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="drinks" data-name="Sparkling lime water">
+          <div class="product-image image-water">
+            <span class="product-badge">Bright & bubbly</span>
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=600&q=85" alt="Refreshing lime drink with ice">
+          </div>
+          <div class="product-info">
+            <p class="product-weight">300 ml · no added sugar</p>
+            <h3>Sparkling lime water</h3>
+            <div class="product-buy"><strong>₹55</strong><button class="add-button" type="button" aria-label="Add Sparkling lime water to cart">Add</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No matches yet. Try another search or category.</p>
+    </section>
+  </main>
+
+  <!-- 4. Interactive behavior and responsive states -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 5. Footer and final details -->
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <a class="wordmark footer-mark" href="#" aria-label="Sprout home">sprout<span>.</span></a>
+      <p>Good food, good mood. Delivered with care.</p>
+      <span>© 2025 Sprout Market</span>
+    </div>
+  </footer>
+</body>
+</html>
